@@ -1,7 +1,7 @@
 {
-  "versao": "0.2.1",
-  "url": "https://raw.githubusercontent.com/FireC4io/monitor-wrpdv-versoes/main/teste/0.2.1/agente-wrpdv.exe",
-  "tamanho": 4811264,
-  "sha256": "6af6d1328b342fb983fed800a9fcc423da0679001da28a041d8a3029287b8229",
-  "assinatura": "fcc9866db1138259ff67b49368e1e7f01938717d982026510fd7a35195b63143be92866f9af6514728a1b5c1b6913754dd9d15b3169769159a4e4b712a61c606"
+  "versao": "0.2.2",
+  "url": "https://raw.githubusercontent.com/FireC4io/monitor-wrpdv-versoes/main/teste/0.2.2/agente-wrpdv.exe",
+  "tamanho": 4807168,
+  "sha256": "d8232ef6a8bb50730f3b50d1c56e97c79087ff2c831a6ae5bff573586bdd3d86",
+  "assinatura": "e1e94825a683c241d804b13c5fe91e70ffeac3614e689b082b7c1d1ad40b37bf892ab74358a07948e46de9051c3920e1e37e65cf7f1f7e6a9be6cfd8ae21ca0a"
 }
